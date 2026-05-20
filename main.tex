@@ -1,0 +1,292 @@
+\documentclass[12pt,openany]{report}
+
+% -------------------- PAQUETES --------------------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{caption}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{enumitem}
+\usepackage{listings}
+\usepackage{xcolor}
+
+% -------------------- CONFIGURACIÓN --------------------
+\geometry{
+	a4paper,
+	left=3cm,
+	right=3cm,
+	top=3cm,
+	bottom=3cm
+}
+
+\setstretch{1.5}
+
+\hypersetup{
+	colorlinks=true,
+	linkcolor=blue,
+	urlcolor=blue
+}
+
+% -------------------- DOCUMENTO --------------------
+\begin{document}
+
+\appendix
+
+\chapter{Configuración del entorno de simulación}
+
+\section{Instalación de Webots}
+
+Webots es una aplicación de código abierto utilizado para simular robots gracias a su entorno de desarrollo para modelar, programar y simular.
+
+\subsection{Requisitos del sistema}
+
+\begin{itemize}
+    \item Peso: 250,7MB
+    \item Versión: R2025a
+    \item RAM: 2 GB
+    \item Tarjeta gráfica: NVIDIA o AMD
+    \item Compatibilidad:
+    
+    Linux (Ubuntu, Red Hat, Mandrake, Debian, Gentoo, Arch, SuSE y Slackware).
+
+    Windows (Windows 10 de 64 bits y Windows 11).
+
+    Mac (MacOS 12 “Monterrey”, macOS 13 “Ventura” y macOS 14 “Sonoma”).
+\end{itemize}
+
+\subsection{Descarga}
+
+Se ingresó al siguiente enlace 
+\href{https://cyberbotics.com/#download}{Descargar Webots}
+se seleccionó la flecha de “Descargar” y se eligió “Instalador de Windows” como se muestra en la Figura A.1.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=.5\linewidth]{Imagenes/webots1.png}
+	\caption{Descarga}
+	\label{fig:Webots1}
+\end{figure}
+
+\subsection{Instalación}
+
+Una vez descargado, se siguieron las instrucciones de instalación que consisten en seleccionar la ubicación del archivo y otorgar permisos dando click sobre “Next”, como se puede observar en la Figura A.2.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=.5\linewidth]{Imagenes/webots2.png}
+	\caption{Instalación}
+	\label{fig:Webots2}
+\end{figure}
+
+Después se ingresa a la aplicación, como en la Figura A.3, esto puede tomar unos segundos.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=.7\linewidth]{Imagenes/webots3.png}
+	\caption{Ejecución}
+	\label{fig:Webots3}
+\end{figure}
+
+\section{Nuevo proyecto}
+
+En la Figura A.4 se muestran los pasos para crear un nuevo mundo, se seleccionó la opción “file” - “new” - “New Project Directory…”.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=.9\linewidth]{Imagenes/webots4.png}
+	\caption{Crear nuevo proyecto}
+	\label{fig:Webots4}
+\end{figure}
+
+Apareció la ventana de la Figura A.5, se da click en “Next”.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=.7\linewidth]{Imagenes/webots5.png}
+	\caption{Ventana creación de proyecto}
+	\label{fig:Webots5}
+\end{figure}
+
+Se le asigna un nombre al nuevo mundo, como en la Figura A.6 y se selecciona “Next”.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=.7\linewidth]{Imagenes/webots6.png}
+	\caption{Asignación de nombre}
+	\label{fig:Webots6}
+\end{figure}
+
+Finalmente en la Figura A.7 se eligió la opción “Finish”.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=.7\linewidth]{Imagenes/webots7.png}
+	\caption{Finalizar creación del proyecto}
+	\label{fig:Webots7}
+\end{figure}
+
+\subsection{Cargar modelos}
+
+Al crear el nuevo proyecto nos mostrará la pantalla con el mundo vacío como en la Figura A.8.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=.7\linewidth]{Imagenes/webots8.png}
+	\caption{Nuevo mundo}
+	\label{fig:Webots8}
+\end{figure}
+
+En la barra superior se da click en el icono “+” y se abrió la ventana de la Figura A.9.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=.5\linewidth]{Imagenes/webots9.png}
+	\caption{Agregar modelos}
+	\label{fig:Webots9}
+\end{figure}
+
+En la Figura A.10 y A.11 se muestran los dos modelos cargados, primero un piso y después el robot NAO, estos se pueden buscar en la sección “PROTO nodes” o directamente escribiendo en la barra de “Find” el modelo que se necesita, se seleccionan y se da click en “add”.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=.5\linewidth]{Imagenes/webots10.png}
+	\caption{Arena}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=.5\linewidth]{Imagenes/webots11.png}
+	\caption{Modelo NAO}
+	\label{fig:Webots10y11}
+\end{figure}
+
+Se agregaron los modelos en el mundo y se acomodaron como en la figura A.12.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=.5\linewidth]{Imagenes/webots13.png}
+	\caption{Mundo con modelos}
+	\label{fig:Webots12}
+\end{figure}
+
+\chapter{Configuración del entorno de desarrollo}
+
+Este apéndice detalla el proceso de configuración del entorno de desarrollo para el robot NAO, se describe la instalación del sistema operativo base, las librerías necesarias, las toolchains de NAOqi y la configuración de OpenCV.
+
+\section{Instalación del sistema operativo}
+
+Para el trabajo de esta tesis se utilizó el sistema operativo Linux Ubuntu 14.04 LTS. La versión fue seleccionada por su compatibilidad con las versiones del SDK de NAOqi. Una vez instalado el sistema operativo, fue indispensable instalar librerías base que permitieran la correcta compilación de los programas a utilizar. El comando ejecutado en la terminal fue el siguiente:
+
+\begin{lstlisting}[language=bash]
+sudo apt-get install gcc-multilib libc6-dev libc6-i386 python-pip
+\end{lstlisting}
+
+Para organizar los archivos del SDK y los proyectos, se creó una estructura jerárquica dentro de la carpeta del usuario, entrando a ella desde la terminal se utilizaron los siguientes comandos:
+
+\begin{itemize}
+	\item mkdir nao
+	\item cd nao
+	\item mkdir devtools
+	\item mkdir workspace
+\end{itemize}
+
+La carpeta devtools se destinó para guardar los paquetes del núcleo de NAOqi, mientras que workspace se utilizó como espacio de trabajo para los proyectos de programación, pruebas y compilación.
+
+\subsection{Instalación y Configuración de Qibuild}
+
+Dentro de la carpeta devtools se copiaron y descomprimieron los paquetes de NAOqi. El primer paso fue instalar qibuild, la herramienta necesaria para manejar la compilación de proyectos.
+
+\begin{itemize}
+	\item cd qibuild/
+	\item python setup.py build
+	\item sudo python setup.py install
+	\item qibuild config --wizard
+	\item cd ..
+\end{itemize}
+
+\subsection{Definición de Toolchains}
+
+Se definieron las toolchains, que establecen los entornos de compilación para el robot (cross) y el entorno local (local) para simulación y pruebas.
+
+\begin{lstlisting}[language=bash]
+qitoolchain create cross ~/nao/devtools/linux64-nao-atom-cross-toolchain-1.14.5/toolchain.xml
+
+qitoolchain create local ~/nao/devtools/naoqi-sdk-1.14.5-linux64/toolchain.xml
+\end{lstlisting}
+
+\begin{itemize}
+	\item cd ..
+	\item cd workspace/
+	\item qibuild init
+	\item qitoolchain set-default --config local
+\end{itemize}
+
+Dado que el módulo de captura de imágenes requería la versión 2.1.2.17 del SDK de NAOqi, para evitar conflictos con la instalación posterior de OpenCV 2.4.13 se eliminaron las librerías de OpenCV preinstaladas en el SDK.
+
+\begin{itemize}
+	\item cd ..
+	\item cd devtools
+	\item rm -rf include/opencv*
+	\item rm -rf lib/opencv*
+	\item rm -rf share/OpenCV
+\end{itemize}
+
+Posteriormente, se actualizó la toolchain local para que apuntara a esta versión modificada del SDK.
+
+\begin{itemize}
+	\item qitoolchain create local ~/nao/devtools/naoqi-sdk-2.1.2.17-linux64/toolchain.xml
+\end{itemize}
+
+\subsection{Instalación de OpenCV 2.4.13}
+
+Para el desarrollo del algoritmo de detección de emociones, se instaló OpenCV 2.4.13. Se instalaron todas las librerías necesarias para la compilación completa de OpenCV.
+
+\begin{itemize}
+	\item sudo apt-get update
+	
+	\item sudo apt-get install -y build-essential cmake libgtk2.0-dev pkg-config python-numpy python-dev libavcodec-dev libavformat-dev libswscale-dev libjpeg-dev libpng-dev libtiff-dev libjasper-dev
+	
+	\item sudo apt-get -qq install build-essential checkinstall cmake pkg-config yasm libjpeg-dev libjasper-dev libavcodec-dev libavformat-dev libswscale-dev libdc1394-22-dev libxine-dev libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev libv4l-dev python-dev python-numpy libtbb-dev libqt4-dev libgtk2.0-dev libmp3lame-dev libopencore-amrnb-dev libopencore-amrwb-dev libtheora-dev libvorbis-dev libxvidcore-dev x264 v4l-utils
+\end{itemize}
+
+Se realizó la compilación e instalación final de la librería.
+
+\begin{itemize}
+	\item cd /opt/opencv-2.4.13
+	\item mkdir release
+	\item cd release
+\end{itemize}
+
+\begin{lstlisting}[language=bash]
+cmake -D CMAKE_BUILD_TYPE=RELEASE \
+-D WITH_TBB=ON \
+-D BUILD_NEW_PYTHON_SUPPORT=ON \
+-D WITH_V4L=ON \
+-D INSTALL_C_EXAMPLES=ON \
+-D INSTALL_PYTHON_EXAMPLES=ON \
+-D BUILD_EXAMPLES=ON \
+-D WITH_QT=ON \
+-D WITH_OPENGL=ON ..
+\end{lstlisting}
+
+\begin{itemize}
+	\item make -j4
+	\item sudo make install
+\end{itemize}
+
+Finalmente, se actualizó la configuración de las rutas de las librerías dinámicas del sistema:
+
+\begin{itemize}
+	\item sudo gedit /etc/ld.so.conf.d/opencv.conf
+	\item sudo ldconfig
+\end{itemize}
+
+\end{document}
